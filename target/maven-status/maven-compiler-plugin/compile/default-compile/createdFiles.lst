@@ -1,0 +1,5 @@
+com\example\crawler\PageFetcher.class
+com\example\crawler\URLManager.class
+com\example\crawler\LinkExtractor.class
+com\example\crawler\URLManager$UrlDepthPair.class
+com\example\crawler\WebCrawler.class
